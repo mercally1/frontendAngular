@@ -1,0 +1,107 @@
+<div class="container">
+    <!-- <h2>{{title}}</h2>
+   <ul>
+    
+    <li *ngFor="let task of tasks(); index as i">
+        {{ task }}
+    </li>
+</ul>
+
+<h1>{{'I CAN DO IT '.repeat(2)}}</h1>
+<p>La suma de 3+3 el resultado es {{ 3+ 3}}</p>
+<p>
+    My name is {{name}} <br>
+    I am {{ edad }} years old
+</p>
+<br>
+<p>
+    <input type="text" [value]="name">
+    <button [disabled]="disabled">Click me </button>
+    <br><br>
+    <img [src]="img2" width="500px" height="650px">
+    <br>
+</p>
+
+<h2>
+    persona : {{ person.name1 }} <br>
+    avatar :
+     <img [src]="person.avatar" width="75">
+</h2>
+<hr>
+<button (click)="clickHandle()">Click me  </button>
+<br>
+<button (dbclick)="clickHandle()">double me</button> 
+<p>(change)</p>
+ <input type="number" [value]="person.age" (change)="changeHandler($event)">
+
+ <p>(keydown)</p>
+ <input type="text" [value]="person.name1()" (keydown)="keydownHandler($event)">
+
+ <h1>Signal</h1><input type="text" [value]="person.name1()" (change)="changeHandler($event)">
+
+<ul>
+    <li *ngFor="let task of tasks(); index as i"> 
+       {{i}} {{task}}
+    </li>
+</ul>
+<hr>
+
+<div *ngIf="name === 'jorge' "> 
+    my name is Jorge Mercadillo<br>
+    tu eres my amigo de la childhood
+</div>
+
+<input type="number" [value]="user().edad" (change)="changeAge($event)">
+<br>
+<div *ngIf="user().name === 'pepito perez' && user().edad > 25 ; else elseBlock "> 
+  soy pepito perez y soy menor de {{user().edad}}
+</div>
+
+<ng-template #elseBlock>
+    Soy juanito amgo de 
+    Nicolas de el amigo de la maestra
+</ng-template> 
+
+<br><br> -->
+
+<input type="text" [value]="user().name" (change)="changeName($event)">
+
+<div [ngSwitch]="user().name">
+    <p *ngSwitchCase="'nicolas'">nicolas</p>
+    <p *ngSwitchCase="'pepito perez'">yo soy pepito perez</p>
+    <p *ngSwitchDefault>No cumple con ninguna de la opciones </p>
+</div>
+
+<input type="color" [formControl]="colorCtrl">
+<p>color: {{colorCtrl.value}}</p>
+
+<svg>
+    <g>
+        <rect x="0" y="0" height="100" width="100" [attr.fill]="colorCtrl.value" />
+    </g>
+</svg>
+<hr />
+<input type="number" [formControl]="widthCtrl"><br><br>
+<span class="box" [style.width.px]="widthCtrl.value"></span>
+
+<hr />
+
+<p>
+    <input type="text" [formControl]="nameCtrl"> <br>
+    
+    <span class="message-error" [class.show]="nameCtrl.invalid && nameCtrl.touched">
+        Nombre es incorrecto, accepta minimo 5 caracteres
+    </span>
+</p>
+
+<p>
+    <input type="text" name="" id="">
+</p>
+
+
+
+
+
+</div>
+
+
